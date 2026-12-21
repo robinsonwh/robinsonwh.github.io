@@ -69,8 +69,9 @@
     font-size: 0.9rem;
     margin-top: 0.1rem;
   }
-  .note { color: var(--muted); font-size: 0.9rem; }
-  .desc { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.8rem !important; }
+  .head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 0.75rem; }
+  .url { color: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.8rem; }
+  .note { display: block; color: var(--muted); font-size: 0.9rem; margin-top: 0.15rem; }
   .arrow {
     color: var(--muted);
     transition: transform 0.15s ease, color 0.15s ease;
@@ -95,8 +96,7 @@
     <li>
       <a class="row" href="https://www.linkedin.com/in/williamh-robinson/" target="_blank" rel="noopener">
         <span>
-          <span class="label">LinkedIn</span>
-          <span class="desc">linkedin.com/in/williamh-robinson</span>
+          <span class="head"><span class="label">LinkedIn</span><span class="url">linkedin.com/in/williamh-robinson</span></span>
         </span>
         <span class="arrow" aria-hidden="true">↗</span>
       </a>
@@ -104,8 +104,8 @@
     <li>
       <a class="row" href="https://doi.org/10.17181/as1r0-h2g62" target="_blank" rel="noopener">
         <span>
-          <span class="label">Master's thesis</span> <span class="note">· space charge and beam halo in the LHC and SPS, CERN</span>
-          <span class="desc">doi.org/10.17181/as1r0-h2g62</span>
+          <span class="head"><span class="label">Master's thesis</span><span class="url">doi.org/10.17181/as1r0-h2g62</span></span>
+          <span class="note">Space charge and beam halo in the LHC and SPS, CERN</span>
         </span>
         <span class="arrow" aria-hidden="true">↗</span>
       </a>
@@ -113,8 +113,7 @@
     <li>
       <a class="row" href="https://github.com/robinsonwh" target="_blank" rel="noopener">
         <span>
-          <span class="label">GitHub</span>
-          <span class="desc">github.com/robinsonwh</span>
+          <span class="head"><span class="label">GitHub</span><span class="url">github.com/robinsonwh</span></span>
         </span>
         <span class="arrow" aria-hidden="true">↗</span>
       </a>
@@ -122,8 +121,8 @@
     <li>
       <a class="row" href="https://veduta.uk" target="_blank" rel="noopener">
         <span>
-          <span class="label">Veduta</span> <span class="note">· photos and a floor plan to a 3D model, Imperial AI Hack</span>
-          <span class="desc">veduta.uk</span>
+          <span class="head"><span class="label">Veduta</span><span class="url">veduta.uk</span></span>
+          <span class="note">Photos and a floor plan to a 3D model, Imperial AI Hack</span>
         </span>
         <span class="arrow" aria-hidden="true">↗</span>
       </a>
